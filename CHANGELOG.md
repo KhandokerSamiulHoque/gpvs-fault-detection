@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.2.0 (14 December 2026)
+## 1.2.0 (15 December 2026)
 Added
 - `17_fault_time_check.py` and `results_faulttime/` (340 logged fits): E2 on windows that end before 7 s, the published fault time, and E3b with every onset set to 7 s and then 8 s.
 - `18_f4_window_check.py`: tests whether the sliding-detector alarms in F4L between 7 and 8 s stand out from fault-free 1 s spans. Reads stored scores only.
