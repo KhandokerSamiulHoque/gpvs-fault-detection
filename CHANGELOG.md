@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.2.0 (14 December 2026)
+Added
+- `17_fault_time_check.py` and `results_faulttime/` (340 logged fits): E2 on windows that end before 7 s, the published fault time, and E3b with every onset set to 7 s and then 8 s.
+- `18_f4_window_check.py`: tests whether the sliding-detector alarms in F4L between 7 and 8 s stand out from fault-free 1 s spans. Reads stored scores only.
+- `19_cue_and_split_tests.py` and `results_cues/` (184 logged runs): permutation test of E2, E2 on one feature group at a time, and E3a with whole 1 s and 2 s blocks held out.
+- `docs/prereg_faulttime_2026-12-07.md`, `docs/prereg_f4_2026-12-07.md`, `docs/prereg_cues_2026-12-07.md`: the plan for each test, frozen before it ran.
+
+Changed
+- `06_tables.py` reads the 10-seed CNN file and reports macro-F1 on seven and on six classes.
+- Comments in `03_onset.py` and `04_experiments.py`. No result changes.
+- README: new results table and updated limits. The note that the fault-time conflict was untested is replaced by the result.
+
 ## 1.1.0 (12 November 2026)
 Added
 - `11_cnn.py`: 1D CNN on raw 20 ms waveforms for E2 and E3b, 3 seeds and a 10-seed run.
