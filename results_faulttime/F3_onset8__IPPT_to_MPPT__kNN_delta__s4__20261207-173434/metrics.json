@@ -1,0 +1,21 @@
+{
+  "run_id": "F3_onset8__IPPT_to_MPPT__kNN_delta__s4__20261207-173434",
+  "exp": "F3_onset8",
+  "method": "kNN_delta",
+  "dataset": "IPPT_to_MPPT",
+  "seed": 4,
+  "fold": null,
+  "config": {
+    "model": "Pipeline"
+  },
+  "metrics": {
+    "macro_f1": 0.5096001338678958,
+    "n_train": 3395.0,
+    "n_test": 3329.0
+  },
+  "git_commit": "unavailable",
+  "git_dirty": false,
+  "data_sha256": {},
+  "wall_clock_s": 1.634,
+  "status": "ok"
+}

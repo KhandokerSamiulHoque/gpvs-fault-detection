@@ -1,0 +1,21 @@
+{
+  "run_id": "F3_onset8__MPPT_to_IPPT__SVM-RBF_delta__s4__20261207-173046",
+  "exp": "F3_onset8",
+  "method": "SVM-RBF_delta",
+  "dataset": "MPPT_to_IPPT",
+  "seed": 4,
+  "fold": null,
+  "config": {
+    "model": "Pipeline"
+  },
+  "metrics": {
+    "macro_f1": 0.26675579730969845,
+    "n_train": 3329.0,
+    "n_test": 3395.0
+  },
+  "git_commit": "unavailable",
+  "git_dirty": false,
+  "data_sha256": {},
+  "wall_clock_s": 1.402,
+  "status": "ok"
+}

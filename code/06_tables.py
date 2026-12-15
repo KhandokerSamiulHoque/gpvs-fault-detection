@@ -39,13 +39,13 @@ fa_cols = ["false_alarm_rate", "false_alarm_basis"] if "false_alarm_rate" in det
 out.append(det[["detector", "file", "fault", "onset_t", "detected", "delay_s"] + fa_cols +
                ["post_alarm_fraction"]].round(3).to_markdown(index=False))
 
-cnn_path = RES / "cnn_results.csv"
+cnn_path = RES / "cnn_results_seeds.csv"   # the 10-seed file, not the three-seed cnn_results.csv
 if cnn_path.exists():
     cnn = pd.read_csv(cnn_path)
-    out.append("\n\n## Table: 1D CNN on raw waveforms (macro-F1 mean ± sd over seeds, 11_cnn.py)\n")
-    g = cnn.groupby(["exp", "scope", "input"])["macro_f1"].agg(["mean", "std"]).reset_index()
-    g["macro_f1"] = g["mean"].map("{:.3f}".format) + " ± " + g["std"].map("{:.3f}".format)
-    out.append(g.drop(columns=["mean", "std"]).to_markdown(index=False))
+    out.append(f"\n\n## Table: 1D CNN on raw waveforms (mean and sd over {cnn.seed.nunique()} seeds, 11_cnn.py)\n")
+    g = cnn.groupby(["exp", "scope", "input"])[["macro_f1", "macro_f1_six"]].agg(["mean", "std"]).round(3)
+    g.columns = [f"{a}_{b}" for a, b in g.columns]
+    out.append(g.reset_index().to_markdown(index=False))
 checks = Path(__file__).resolve().parents[1] / "results_checks"
 if checks.exists():
     meta = [json.loads(f.read_text(encoding="utf-8")) for f in checks.glob("H6_E3b__*/metrics.json")]

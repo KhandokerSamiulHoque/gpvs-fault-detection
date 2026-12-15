@@ -1,0 +1,21 @@
+{
+  "run_id": "F3_onset7__MPPT_to_IPPT__LightGBM_delta__s3__20261207-171801",
+  "exp": "F3_onset7",
+  "method": "LightGBM_delta",
+  "dataset": "MPPT_to_IPPT",
+  "seed": 3,
+  "fold": null,
+  "config": {
+    "model": "LGBMClassifier"
+  },
+  "metrics": {
+    "macro_f1": 0.38285870463116406,
+    "n_train": 3305.0,
+    "n_test": 3395.0
+  },
+  "git_commit": "unavailable",
+  "git_dirty": false,
+  "data_sha256": {},
+  "wall_clock_s": 10.387,
+  "status": "ok"
+}

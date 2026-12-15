@@ -1,0 +1,21 @@
+{
+  "run_id": "F2_blocked__MPPT__rf_shuffled__s4__20261207-171157",
+  "exp": "F2_blocked",
+  "method": "rf_shuffled",
+  "dataset": "MPPT",
+  "seed": 4,
+  "fold": null,
+  "config": {
+    "model": "RandomForestClassifier"
+  },
+  "metrics": {
+    "macro_f1": 0.10289785245998329,
+    "n_train": 939.0,
+    "n_test": 404.0
+  },
+  "git_commit": "unavailable",
+  "git_dirty": false,
+  "data_sha256": {},
+  "wall_clock_s": 2.789,
+  "status": "ok"
+}

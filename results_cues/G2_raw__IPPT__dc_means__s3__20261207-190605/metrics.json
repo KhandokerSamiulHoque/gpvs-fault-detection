@@ -1,0 +1,21 @@
+{
+  "run_id": "G2_raw__IPPT__dc_means__s3__20261207-190605",
+  "exp": "G2_raw",
+  "method": "dc_means",
+  "dataset": "IPPT",
+  "seed": 3,
+  "fold": null,
+  "config": {
+    "model": "RandomForestClassifier"
+  },
+  "metrics": {
+    "macro_f1": 0.8185984517170796,
+    "n_train": 2290.0,
+    "n_test": 986.0
+  },
+  "git_commit": "unavailable",
+  "git_dirty": false,
+  "data_sha256": {},
+  "wall_clock_s": 1.775,
+  "status": "ok"
+}

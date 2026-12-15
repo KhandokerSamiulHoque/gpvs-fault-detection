@@ -1,0 +1,21 @@
+{
+  "run_id": "F3_onset8__IPPT_to_MPPT__RF_delta__s1__20261207-173339",
+  "exp": "F3_onset8",
+  "method": "RF_delta",
+  "dataset": "IPPT_to_MPPT",
+  "seed": 1,
+  "fold": null,
+  "config": {
+    "model": "RandomForestClassifier"
+  },
+  "metrics": {
+    "macro_f1": 0.4109909282147413,
+    "n_train": 3395.0,
+    "n_test": 3329.0
+  },
+  "git_commit": "unavailable",
+  "git_dirty": false,
+  "data_sha256": {},
+  "wall_clock_s": 2.523,
+  "status": "ok"
+}

@@ -1,0 +1,21 @@
+{
+  "run_id": "G2_delta__MPPT__ac_currents__s0__20261207-190506",
+  "exp": "G2_delta",
+  "method": "ac_currents",
+  "dataset": "MPPT",
+  "seed": 0,
+  "fold": null,
+  "config": {
+    "model": "RandomForestClassifier"
+  },
+  "metrics": {
+    "macro_f1": 0.6945482221387713,
+    "n_train": 1533.0,
+    "n_test": 662.0
+  },
+  "git_commit": "unavailable",
+  "git_dirty": false,
+  "data_sha256": {},
+  "wall_clock_s": 3.649,
+  "status": "ok"
+}

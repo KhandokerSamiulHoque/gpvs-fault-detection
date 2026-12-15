@@ -1,0 +1,21 @@
+{
+  "run_id": "F1_blocked__MPPT__rf_raw__s2__20261207-171000",
+  "exp": "F1_blocked",
+  "method": "rf_raw",
+  "dataset": "MPPT",
+  "seed": 2,
+  "fold": null,
+  "config": {
+    "model": "RandomForestClassifier"
+  },
+  "metrics": {
+    "macro_f1": 1.0,
+    "n_train": 1669.0,
+    "n_test": 724.0
+  },
+  "git_commit": "unavailable",
+  "git_dirty": false,
+  "data_sha256": {},
+  "wall_clock_s": 2.228,
+  "status": "ok"
+}

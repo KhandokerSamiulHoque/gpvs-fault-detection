@@ -1,0 +1,21 @@
+{
+  "run_id": "G1_permuted__IPPT__rf_all52__s0__20261207-191912",
+  "exp": "G1_permuted",
+  "method": "rf_all52",
+  "dataset": "IPPT",
+  "seed": 0,
+  "fold": null,
+  "config": {
+    "n_perm": 200
+  },
+  "metrics": {
+    "null_max": 0.18847167711815935,
+    "null_mean": 0.12791050783798638,
+    "n_perm": 200.0
+  },
+  "git_commit": "unavailable",
+  "git_dirty": false,
+  "data_sha256": {},
+  "wall_clock_s": 431.261,
+  "status": "ok"
+}

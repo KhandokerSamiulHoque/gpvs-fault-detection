@@ -1,0 +1,21 @@
+{
+  "run_id": "G3_block2s__both__RF_raw__s1__20261207-190920",
+  "exp": "G3_block2s",
+  "method": "RF_raw",
+  "dataset": "both",
+  "seed": 1,
+  "fold": null,
+  "config": {
+    "model": "RandomForestClassifier"
+  },
+  "metrics": {
+    "macro_f1": 0.8514966101704687,
+    "n_train": 4826.0,
+    "n_test": 1837.0
+  },
+  "git_commit": "unavailable",
+  "git_dirty": false,
+  "data_sha256": {},
+  "wall_clock_s": 2.728,
+  "status": "ok"
+}

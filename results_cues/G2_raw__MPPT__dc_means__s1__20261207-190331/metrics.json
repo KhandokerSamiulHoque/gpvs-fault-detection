@@ -1,0 +1,21 @@
+{
+  "run_id": "G2_raw__MPPT__dc_means__s1__20261207-190331",
+  "exp": "G2_raw",
+  "method": "dc_means",
+  "dataset": "MPPT",
+  "seed": 1,
+  "fold": null,
+  "config": {
+    "model": "RandomForestClassifier"
+  },
+  "metrics": {
+    "macro_f1": 0.9656459789937568,
+    "n_train": 2268.0,
+    "n_test": 977.0
+  },
+  "git_commit": "unavailable",
+  "git_dirty": false,
+  "data_sha256": {},
+  "wall_clock_s": 1.779,
+  "status": "ok"
+}

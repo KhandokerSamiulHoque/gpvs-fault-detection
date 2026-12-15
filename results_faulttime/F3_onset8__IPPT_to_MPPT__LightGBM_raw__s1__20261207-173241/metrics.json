@@ -1,0 +1,21 @@
+{
+  "run_id": "F3_onset8__IPPT_to_MPPT__LightGBM_raw__s1__20261207-173241",
+  "exp": "F3_onset8",
+  "method": "LightGBM_raw",
+  "dataset": "IPPT_to_MPPT",
+  "seed": 1,
+  "fold": null,
+  "config": {
+    "model": "LGBMClassifier"
+  },
+  "metrics": {
+    "macro_f1": 0.319182639383371,
+    "n_train": 3395.0,
+    "n_test": 3329.0
+  },
+  "git_commit": "unavailable",
+  "git_dirty": false,
+  "data_sha256": {},
+  "wall_clock_s": 5.125,
+  "status": "ok"
+}

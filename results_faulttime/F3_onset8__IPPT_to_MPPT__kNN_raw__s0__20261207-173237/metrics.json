@@ -1,0 +1,21 @@
+{
+  "run_id": "F3_onset8__IPPT_to_MPPT__kNN_raw__s0__20261207-173237",
+  "exp": "F3_onset8",
+  "method": "kNN_raw",
+  "dataset": "IPPT_to_MPPT",
+  "seed": 0,
+  "fold": null,
+  "config": {
+    "model": "Pipeline"
+  },
+  "metrics": {
+    "macro_f1": 0.39183543957211137,
+    "n_train": 3395.0,
+    "n_test": 3329.0
+  },
+  "git_commit": "unavailable",
+  "git_dirty": false,
+  "data_sha256": {},
+  "wall_clock_s": 0.901,
+  "status": "ok"
+}

@@ -1,0 +1,21 @@
+{
+  "run_id": "F1_random__IPPT__rf_shuffled__s4__20261207-171316",
+  "exp": "F1_random",
+  "method": "rf_shuffled",
+  "dataset": "IPPT",
+  "seed": 4,
+  "fold": null,
+  "config": {
+    "model": "RandomForestClassifier"
+  },
+  "metrics": {
+    "macro_f1": 0.1774511513816878,
+    "n_train": 1703.0,
+    "n_test": 730.0
+  },
+  "git_commit": "unavailable",
+  "git_dirty": false,
+  "data_sha256": {},
+  "wall_clock_s": 3.212,
+  "status": "ok"
+}

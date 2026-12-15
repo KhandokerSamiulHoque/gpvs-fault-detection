@@ -1,0 +1,21 @@
+{
+  "run_id": "F1_random__MPPT__rf_shuffled__s3__20261207-171009",
+  "exp": "F1_random",
+  "method": "rf_shuffled",
+  "dataset": "MPPT",
+  "seed": 3,
+  "fold": null,
+  "config": {
+    "model": "RandomForestClassifier"
+  },
+  "metrics": {
+    "macro_f1": 0.17929432437064016,
+    "n_train": 1675.0,
+    "n_test": 718.0
+  },
+  "git_commit": "unavailable",
+  "git_dirty": false,
+  "data_sha256": {},
+  "wall_clock_s": 2.882,
+  "status": "ok"
+}

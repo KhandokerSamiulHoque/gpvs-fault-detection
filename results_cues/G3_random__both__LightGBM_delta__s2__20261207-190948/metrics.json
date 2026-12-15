@@ -1,0 +1,21 @@
+{
+  "run_id": "G3_random__both__LightGBM_delta__s2__20261207-190948",
+  "exp": "G3_random",
+  "method": "LightGBM_delta",
+  "dataset": "both",
+  "seed": 2,
+  "fold": null,
+  "config": {
+    "model": "LGBMClassifier"
+  },
+  "metrics": {
+    "macro_f1": 1.0,
+    "n_train": 4664.0,
+    "n_test": 1999.0
+  },
+  "git_commit": "unavailable",
+  "git_dirty": false,
+  "data_sha256": {},
+  "wall_clock_s": 4.568,
+  "status": "ok"
+}

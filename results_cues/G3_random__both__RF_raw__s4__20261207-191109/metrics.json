@@ -1,0 +1,21 @@
+{
+  "run_id": "G3_random__both__RF_raw__s4__20261207-191109",
+  "exp": "G3_random",
+  "method": "RF_raw",
+  "dataset": "both",
+  "seed": 4,
+  "fold": null,
+  "config": {
+    "model": "RandomForestClassifier"
+  },
+  "metrics": {
+    "macro_f1": 0.9680871238508529,
+    "n_train": 4664.0,
+    "n_test": 1999.0
+  },
+  "git_commit": "unavailable",
+  "git_dirty": false,
+  "data_sha256": {},
+  "wall_clock_s": 2.438,
+  "status": "ok"
+}

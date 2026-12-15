@@ -106,8 +106,8 @@ for scope in ["MPPT", "both"]:
                      "seed": seed, **scores(yte, m.predict(Xte))})
 
 # ================= E2: shortcut probe on fault-free windows =================
-# Only windows before onset (and outside the guard band) of runs with a locatable onset, plus F0 runs
-# truncated to the same median time span. Label = the run's fault id. Physically all are normal.
+# Only windows before the estimated onset (and outside the guard band) of runs with a locatable onset, plus
+# every window of the F0 runs. Label = the run's fault id. Normal by our onset estimates.
 pre = w[(~w.post) & (~w.near_onset) & (w.locatable | (w.fault == 0))]
 for scope in ["MPPT", "IPPT"]:
     d = pre[pre["mode"] == scope]

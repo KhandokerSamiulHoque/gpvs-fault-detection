@@ -1,0 +1,21 @@
+{
+  "run_id": "G3_block1s__both__LightGBM_raw__s0__20261207-190826",
+  "exp": "G3_block1s",
+  "method": "LightGBM_raw",
+  "dataset": "both",
+  "seed": 0,
+  "fold": null,
+  "config": {
+    "model": "LGBMClassifier"
+  },
+  "metrics": {
+    "macro_f1": 0.9701575572183958,
+    "n_train": 4627.0,
+    "n_test": 2036.0
+  },
+  "git_commit": "unavailable",
+  "git_dirty": false,
+  "data_sha256": {},
+  "wall_clock_s": 4.027,
+  "status": "ok"
+}

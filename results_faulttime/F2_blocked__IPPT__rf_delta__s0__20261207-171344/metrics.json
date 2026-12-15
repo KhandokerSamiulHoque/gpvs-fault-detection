@@ -1,0 +1,21 @@
+{
+  "run_id": "F2_blocked__IPPT__rf_delta__s0__20261207-171344",
+  "exp": "F2_blocked",
+  "method": "rf_delta",
+  "dataset": "IPPT",
+  "seed": 0,
+  "fold": null,
+  "config": {
+    "model": "RandomForestClassifier"
+  },
+  "metrics": {
+    "macro_f1": 0.9492640360175116,
+    "n_train": 968.0,
+    "n_test": 415.0
+  },
+  "git_commit": "unavailable",
+  "git_dirty": false,
+  "data_sha256": {},
+  "wall_clock_s": 3.027,
+  "status": "ok"
+}

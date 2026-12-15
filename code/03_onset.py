@@ -47,8 +47,8 @@ for name, g in w.groupby("file", sort=True):
         if s > best_s:
             best_k, best_s = k, s
     # Step size per feature: |median of next 2 s - median of previous 2 s|, in units of that feature's
-    # standard deviation over the first 3 s of the run. 2 s is longer than the ~1.4 s oscillation seen in
-    # every run, so the oscillation averages out. A fault that moves only one signal (e.g. a Vdc step)
+    # standard deviation over the first 3 s of the run. 2 s is longer than the ~1.1 s oscillation of the
+    # window means (measured in 16_audit_trace.py), so most of it averages out. A fault that moves only one signal (e.g. a Vdc step)
     # is diluted in the combined score above; this per-feature step catches it.
     raw = g[CP_FEATURES].to_numpy()
     base_sd = raw[:lo].std(0) + 1e-12

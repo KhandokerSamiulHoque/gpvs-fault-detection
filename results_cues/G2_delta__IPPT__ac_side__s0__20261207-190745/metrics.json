@@ -1,0 +1,21 @@
+{
+  "run_id": "G2_delta__IPPT__ac_side__s0__20261207-190745",
+  "exp": "G2_delta",
+  "method": "ac_side",
+  "dataset": "IPPT",
+  "seed": 0,
+  "fold": null,
+  "config": {
+    "model": "RandomForestClassifier"
+  },
+  "metrics": {
+    "macro_f1": 0.9610705431021004,
+    "n_train": 1555.0,
+    "n_test": 671.0
+  },
+  "git_commit": "unavailable",
+  "git_dirty": false,
+  "data_sha256": {},
+  "wall_clock_s": 2.394,
+  "status": "ok"
+}

@@ -1,0 +1,21 @@
+{
+  "run_id": "G2_raw__MPPT__ac_voltages__s4__20261207-190418",
+  "exp": "G2_raw",
+  "method": "ac_voltages",
+  "dataset": "MPPT",
+  "seed": 4,
+  "fold": null,
+  "config": {
+    "model": "RandomForestClassifier"
+  },
+  "metrics": {
+    "macro_f1": 0.771770911536249,
+    "n_train": 2268.0,
+    "n_test": 977.0
+  },
+  "git_commit": "unavailable",
+  "git_dirty": false,
+  "data_sha256": {},
+  "wall_clock_s": 2.952,
+  "status": "ok"
+}

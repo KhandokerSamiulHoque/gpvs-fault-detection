@@ -1,0 +1,21 @@
+{
+  "run_id": "F2_random__MPPT__dummy_stratified__s1__20261207-171102",
+  "exp": "F2_random",
+  "method": "dummy_stratified",
+  "dataset": "MPPT",
+  "seed": 1,
+  "fold": null,
+  "config": {
+    "model": "DummyClassifier"
+  },
+  "metrics": {
+    "macro_f1": 0.14608964954839254,
+    "n_train": 940.0,
+    "n_test": 403.0
+  },
+  "git_commit": "unavailable",
+  "git_dirty": false,
+  "data_sha256": {},
+  "wall_clock_s": 0.983,
+  "status": "ok"
+}

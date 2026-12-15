@@ -1,0 +1,21 @@
+{
+  "run_id": "F2_blocked__MPPT__dummy_stratified__s4__20261207-171159",
+  "exp": "F2_blocked",
+  "method": "dummy_stratified",
+  "dataset": "MPPT",
+  "seed": 4,
+  "fold": null,
+  "config": {
+    "model": "DummyClassifier"
+  },
+  "metrics": {
+    "macro_f1": 0.1415682651066831,
+    "n_train": 939.0,
+    "n_test": 404.0
+  },
+  "git_commit": "unavailable",
+  "git_dirty": false,
+  "data_sha256": {},
+  "wall_clock_s": 1.907,
+  "status": "ok"
+}

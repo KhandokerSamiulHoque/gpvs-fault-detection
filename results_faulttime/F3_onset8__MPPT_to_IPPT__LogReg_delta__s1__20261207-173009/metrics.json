@@ -1,0 +1,21 @@
+{
+  "run_id": "F3_onset8__MPPT_to_IPPT__LogReg_delta__s1__20261207-173009",
+  "exp": "F3_onset8",
+  "method": "LogReg_delta",
+  "dataset": "MPPT_to_IPPT",
+  "seed": 1,
+  "fold": null,
+  "config": {
+    "model": "Pipeline"
+  },
+  "metrics": {
+    "macro_f1": 0.20133301163853376,
+    "n_train": 3329.0,
+    "n_test": 3395.0
+  },
+  "git_commit": "unavailable",
+  "git_dirty": false,
+  "data_sha256": {},
+  "wall_clock_s": 1.878,
+  "status": "ok"
+}

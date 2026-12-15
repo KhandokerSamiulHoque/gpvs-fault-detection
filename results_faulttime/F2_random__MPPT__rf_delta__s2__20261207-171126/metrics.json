@@ -1,0 +1,21 @@
+{
+  "run_id": "F2_random__MPPT__rf_delta__s2__20261207-171126",
+  "exp": "F2_random",
+  "method": "rf_delta",
+  "dataset": "MPPT",
+  "seed": 2,
+  "fold": null,
+  "config": {
+    "model": "RandomForestClassifier"
+  },
+  "metrics": {
+    "macro_f1": 0.9177377547071309,
+    "n_train": 940.0,
+    "n_test": 403.0
+  },
+  "git_commit": "unavailable",
+  "git_dirty": false,
+  "data_sha256": {},
+  "wall_clock_s": 2.401,
+  "status": "ok"
+}

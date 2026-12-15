@@ -1,0 +1,21 @@
+{
+  "run_id": "F3_onset8__IPPT_to_MPPT__SVM-RBF_raw__s3__20261207-173312",
+  "exp": "F3_onset8",
+  "method": "SVM-RBF_raw",
+  "dataset": "IPPT_to_MPPT",
+  "seed": 3,
+  "fold": null,
+  "config": {
+    "model": "Pipeline"
+  },
+  "metrics": {
+    "macro_f1": 0.24939117414313125,
+    "n_train": 3395.0,
+    "n_test": 3329.0
+  },
+  "git_commit": "unavailable",
+  "git_dirty": false,
+  "data_sha256": {},
+  "wall_clock_s": 1.689,
+  "status": "ok"
+}

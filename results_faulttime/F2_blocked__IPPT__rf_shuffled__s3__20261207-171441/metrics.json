@@ -1,0 +1,21 @@
+{
+  "run_id": "F2_blocked__IPPT__rf_shuffled__s3__20261207-171441",
+  "exp": "F2_blocked",
+  "method": "rf_shuffled",
+  "dataset": "IPPT",
+  "seed": 3,
+  "fold": null,
+  "config": {
+    "model": "RandomForestClassifier"
+  },
+  "metrics": {
+    "macro_f1": 0.16948181087591885,
+    "n_train": 968.0,
+    "n_test": 415.0
+  },
+  "git_commit": "unavailable",
+  "git_dirty": false,
+  "data_sha256": {},
+  "wall_clock_s": 2.494,
+  "status": "ok"
+}

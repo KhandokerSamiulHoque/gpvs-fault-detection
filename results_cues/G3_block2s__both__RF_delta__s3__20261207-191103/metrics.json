@@ -1,0 +1,21 @@
+{
+  "run_id": "G3_block2s__both__RF_delta__s3__20261207-191103",
+  "exp": "G3_block2s",
+  "method": "RF_delta",
+  "dataset": "both",
+  "seed": 3,
+  "fold": null,
+  "config": {
+    "model": "RandomForestClassifier"
+  },
+  "metrics": {
+    "macro_f1": 0.8697745661834553,
+    "n_train": 4661.0,
+    "n_test": 2002.0
+  },
+  "git_commit": "unavailable",
+  "git_dirty": false,
+  "data_sha256": {},
+  "wall_clock_s": 2.501,
+  "status": "ok"
+}

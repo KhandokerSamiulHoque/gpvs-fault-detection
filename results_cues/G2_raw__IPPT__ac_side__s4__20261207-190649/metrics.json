@@ -1,0 +1,21 @@
+{
+  "run_id": "G2_raw__IPPT__ac_side__s4__20261207-190649",
+  "exp": "G2_raw",
+  "method": "ac_side",
+  "dataset": "IPPT",
+  "seed": 4,
+  "fold": null,
+  "config": {
+    "model": "RandomForestClassifier"
+  },
+  "metrics": {
+    "macro_f1": 0.9990186342660202,
+    "n_train": 2290.0,
+    "n_test": 986.0
+  },
+  "git_commit": "unavailable",
+  "git_dirty": false,
+  "data_sha256": {},
+  "wall_clock_s": 1.966,
+  "status": "ok"
+}

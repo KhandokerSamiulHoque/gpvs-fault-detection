@@ -1,0 +1,21 @@
+{
+  "run_id": "G1_permuted__MPPT__rf_all52__s0__20261207-191154",
+  "exp": "G1_permuted",
+  "method": "rf_all52",
+  "dataset": "MPPT",
+  "seed": 0,
+  "fold": null,
+  "config": {
+    "n_perm": 200
+  },
+  "metrics": {
+    "null_max": 0.19681461179231796,
+    "null_mean": 0.1270099364876133,
+    "n_perm": 200.0
+  },
+  "git_commit": "unavailable",
+  "git_dirty": false,
+  "data_sha256": {},
+  "wall_clock_s": 434.905,
+  "status": "ok"
+}
